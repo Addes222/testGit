@@ -9,6 +9,7 @@ public class Avvio {
 		System.out.println("il buon Mattia");
 		System.out.println("la mistica Francesca");
 		System.out.println("Gesu' Cri");
+		System.out.println("COOOOOOOOOR");
 
 	}
 
